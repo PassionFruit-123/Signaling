@@ -1,0 +1,192 @@
+#include <stdio.h>
+#include <string.h>
+#include "lwip/err.h"
+#include "lwip/tcp.h"
+#include "xil_printf.h"
+
+
+#include "pl_bram_rd.h"
+#include "xbram.h"
+
+#define PL_BRAM_BASE        XPAR_PL_BRAM_RD_0_S00_AXI_BASEADDR   //PL_RAM_RD基地址
+#define PS_BRAM_START       PL_BRAM_RD_S00_AXI_SLV_REG0_OFFSET   //RAM读开始寄存器地址
+#define PS_BRAM_START_ADDR  PL_BRAM_RD_S00_AXI_SLV_REG1_OFFSET   //RAM起始寄存器地址
+#define PS_BRAM_LEN         PL_BRAM_RD_S00_AXI_SLV_REG2_OFFSET   //PL读RAM的深度
+
+#define PL_BRAM_START       PL_BRAM_RD_S00_AXI_SLV_REG4_OFFSET  //RAM读开始寄存器地址
+#define PL_BRAM_START_ADDR  PL_BRAM_RD_S00_AXI_SLV_REG5_OFFSET   //RAM起始寄存器地址
+#define PL_BRAM_LEN         PL_BRAM_RD_S00_AXI_SLV_REG6_OFFSET   //PL读RAM的深度
+
+#define START_ADDR          0  //RAM起始地址 范围:0~1023
+#define BRAM_DATA_BYTE      4  //BRAM数据字节个数
+#define MAX_LEN 20000
+u32 pl_len,pl_startAddr;
+
+u8 start_update_flag = 0;
+u32 rxbuffer[MAX_LEN];
+u32 plbuffer[MAX_LEN];
+u32 total_bytes = 0;
+struct tcp_pcb *c_pcb;
+char *pData;
+
+void str_wr_bram(int recvlen)
+{
+//	printf("-------------PS to PL-------------recvlen:%d-------\n",recvlen);
+    int i=0,wr_cnt = 0;
+    //每次循环向BRAM中写入1个字符
+    for(i = BRAM_DATA_BYTE*START_ADDR ; i < BRAM_DATA_BYTE*START_ADDR + recvlen ;
+            i += BRAM_DATA_BYTE){
+        XBram_WriteReg(XPAR_BRAM_0_BASEADDR,i,rxbuffer[wr_cnt]);
+        wr_cnt++;
+    }
+    //设置BRAM写入的字符串长度
+    PL_BRAM_RD_mWriteReg(PL_BRAM_BASE, PS_BRAM_LEN , recvlen) ;
+    //设置BRAM的起始地址
+    PL_BRAM_RD_mWriteReg(PL_BRAM_BASE, PS_BRAM_START_ADDR, BRAM_DATA_BYTE*START_ADDR) ;
+    //拉高BRAM开始信号
+    PL_BRAM_RD_mWriteReg(PL_BRAM_BASE, PS_BRAM_START , 1) ;
+    //拉低BRAM开始信号
+    PL_BRAM_RD_mWriteReg(PL_BRAM_BASE, PS_BRAM_START , 0) ;
+}
+
+
+//从BRAM中读出数据
+void str_rd_bram()
+{
+    int read_data=0,i=0;
+    memset(plbuffer,0,MAX_LEN);
+	pl_len=PL_BRAM_RD_mReadReg(PL_BRAM_BASE, PL_BRAM_LEN ) ;
+		//设置BRAM的起始地址
+	pl_startAddr=PL_BRAM_RD_mReadReg(PL_BRAM_BASE, PL_BRAM_START_ADDR) ;
+//	printf("-------------pl_len:%d,pl_startAddr:%d\n",pl_len,pl_startAddr);
+	for(i = pl_startAddr ; i < pl_startAddr + pl_len ;
+				i += BRAM_DATA_BYTE){
+		read_data = XBram_ReadReg(XPAR_BRAM_0_BASEADDR,i) ;
+		plbuffer[i/BRAM_DATA_BYTE]= XBram_ReadReg(XPAR_BRAM_0_BASEADDR,i) ;
+	}
+}
+
+int transfer_data()
+{
+    err_t err;
+//    usleep(100);
+    //printf("----------%d\n",PL_BRAM_RD_mReadReg(PL_BRAM_BASE, PL_BRAM_START));
+    if(PL_BRAM_RD_mReadReg(PL_BRAM_BASE, PL_BRAM_START)==1)
+	{
+//		printf("-------------PL to PS------------\n");
+		str_rd_bram();
+		tcp_nagle_disable(c_pcb);
+		if (tcp_sndbuf(c_pcb) > pl_len) {
+			err = tcp_write(c_pcb, plbuffer, pl_len, 3);
+			if (err != ERR_OK)
+				xil_printf("tcp_server: Error on tcp_write: %d\r\n", err);
+			err = tcp_output(c_pcb);
+			if (err != ERR_OK)
+				xil_printf("tcp_server: Error on tcp_output: %d\r\n", err);
+		} else
+			xil_printf("no space in tcp_sndbuf\r\n");
+	}
+    return 0;
+}
+
+//接收回调函数
+static err_t recv_callback(void *arg, struct tcp_pcb *tpcb, struct pbuf *p, err_t err)
+{
+	struct pbuf *q;
+    if (!p) {
+        tcp_close(tpcb);
+        tcp_recv(tpcb, NULL);
+        xil_printf("tcp connection closed\r\n");
+        return ERR_OK;
+    }
+    memset(rxbuffer,0,MAX_LEN);
+    /*pData = (char *) p->payload;
+	tcp_recved(tpcb, p->tot_len);
+	printf("---------p->len:%d----p->tol_len:%d------\n", p->len,p->tot_len);
+
+    for(int i=0;i<p->len;i++)
+    {
+    	xil_printf("------i:%d-----%x\n",i,pData[i]);
+    }
+
+    str_wr_bram(p->len);
+
+    transfer_data();*/
+    q = p;
+
+	while (q->tot_len != q->len) {
+		//tot_len:表示客户端发送数据的总字节数
+		//len：表示服务器端接收客户端发过来的有效字节数
+		//字符串复制函数。从q->payload中复制q->len个字节到&  rxbuffer[total_bytes]中
+		memcpy(&rxbuffer[total_bytes], q->payload, q->len);
+		total_bytes += q->len;//更新总字节数
+		q = q->next;
+	}
+
+	memcpy(&rxbuffer[total_bytes], q->payload, q->len);
+	total_bytes += q->len;
+	tcp_recved(tpcb, p->tot_len);//当程序处理完数据后一定要调用这个函数，通知内核更新接收窗口
+	str_wr_bram(total_bytes);
+	//transfer_data();
+	total_bytes=0;
+	pbuf_free(p);
+    return ERR_OK;
+}
+
+
+err_t accept_callback(void *arg, struct tcp_pcb *newpcb, err_t err)
+{
+    xil_printf("tcp_server: Connection Accepted\r\n");
+    c_pcb = newpcb;             //保存连接的客户端PCB
+    //设置接收回调
+    tcp_recv(c_pcb, recv_callback);
+    tcp_arg(c_pcb, NULL);
+
+    return ERR_OK;
+}
+
+int start_application()
+{
+    struct tcp_pcb *pcb;
+    err_t err;
+
+    //Qspi初始化
+    err = qspi_init();
+    if (err != XST_SUCCESS) {
+        xil_printf("QSPI init Failed\r\n");
+        return XST_FAILURE;
+    }
+    xil_printf("Successfully init QSPI\r\n");
+
+
+    //创建TCP PCB
+    pcb = tcp_new_ip_type(IPADDR_TYPE_ANY);
+    if (!pcb) {
+        xil_printf("Error creating PCB. Out of Memory\n\r");
+        return -1;
+    }
+
+    //绑定端口号
+    err = tcp_bind(pcb, IP_ANY_TYPE, 6789);
+    if (err != ERR_OK) {
+        xil_printf("Unable to bind to port %d: err = %d\n\r", 6789, err);
+        return -2;
+    }
+
+    //此处不需要回调函数的任何参数
+    tcp_arg(pcb, NULL);
+
+    //侦听连接
+    pcb = tcp_listen(pcb);
+    if (!pcb) {
+        xil_printf("Out of memory while tcp_listen\n\r");
+        return -3;
+    }
+
+    //指定用于传入连接的回调
+    tcp_accept(pcb, accept_callback);
+
+    xil_printf("TCP server started @ port %d\n\r", 6789);
+
+    return 0;
+}

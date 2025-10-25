@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Mar 12 11:16:53 2025
+# Process ID: 14300
+# Current directory: C:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/z7_13p_eth.runs/ila_rx_gtx_125M_synth_1
+# Command line: vivado.exe -log ila_rx_gtx_125M.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_rx_gtx_125M.tcl
+# Log file: C:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/z7_13p_eth.runs/ila_rx_gtx_125M_synth_1/ila_rx_gtx_125M.vds
+# Journal file: C:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/z7_13p_eth.runs/ila_rx_gtx_125M_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ila_rx_gtx_125M.tcl -notrace

@@ -1,0 +1,7 @@
+//arch = zynq; split = false; format = BIN
+the_ROM_image:
+{
+	[bootloader]D:\z7_13p_eth_VivadoProj_gzp\Vitis\top\export\top\sw\top\boot\fsbl.elf
+	D:\z7_13p_eth_VivadoProj_gzp\z7_13p_eth.runs\impl_1\top.bit
+	D:\z7_13p_eth_VivadoProj_gzp\Vitis\Eth\Debug\Eth.elf
+}

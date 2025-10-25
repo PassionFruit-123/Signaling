@@ -1,0 +1,1 @@
+vopt +acc=npr -l elaborate.log -L xilinx_vip -L xpm -L xil_defaultlib -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -work xil_defaultlib xil_defaultlib.vio_back_space xil_defaultlib.glbl -o vio_back_space_opt

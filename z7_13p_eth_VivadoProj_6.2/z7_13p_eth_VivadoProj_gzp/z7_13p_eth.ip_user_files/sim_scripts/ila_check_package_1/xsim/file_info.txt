@@ -1,0 +1,2 @@
+ila_check_package.v,verilog,xil_defaultlib,../../../../../../../pspl_bram_emac_myip/ip_repo/pl_bram_rd_1.0/ila_check_package_1/sim/ila_check_package.v,incdir="../../../../../../../pspl_bram_emac_myip/ip_repo/pl_bram_rd_1.0/ila_check_package_1/hdl/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v

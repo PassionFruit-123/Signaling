@@ -1,0 +1,6 @@
+verilog xil_defaultlib --include "E:/Xilinx/Vivado/2020.2/data/xilinx_vip/include" --include "../../../../../../../pspl_bram_emac_myip/ip_repo/pl_bram_rd_1.0/ila_check_package_1/hdl/verilog" \
+"../../../../../../../pspl_bram_emac_myip/ip_repo/pl_bram_rd_1.0/ila_check_package_1/sim/ila_check_package.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

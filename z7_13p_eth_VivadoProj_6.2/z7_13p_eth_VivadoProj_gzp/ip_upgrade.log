@@ -1,0 +1,300 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Thu Sep 11 11:05:44 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'system_pl_bram_rd_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of system_pl_bram_rd_0_1 (xilinx.com:user:pl_bram_rd:1.0) from (Rev. 16) to (Rev. 18)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Wed Sep 10 11:04:24 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'system_pl_bram_rd_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of system_pl_bram_rd_0_1 (xilinx.com:user:pl_bram_rd:1.0) from (Rev. 15) to (Rev. 16)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Tue Sep  9 22:37:14 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'system_pl_bram_rd_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of system_pl_bram_rd_0_1 (xilinx.com:user:pl_bram_rd:1.0) from (Rev. 14) to (Rev. 15)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Mon Sep  8 20:25:58 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'system_pl_bram_rd_0_1'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of system_pl_bram_rd_0_1 (xilinx.com:user:pl_bram_rd:1.0) from (Rev. 13) to (Rev. 14)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'system_pl_bram_rd_0_1'. These changes may impact your design.
+
+
+-Upgrade has added port 'DelayCntMax'
+
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Tue May 13 20:31:08 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'system_pl_bram_rd_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of system_pl_bram_rd_0_1 (xilinx.com:user:pl_bram_rd:1.0 (Rev. 13)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Tue May 13 17:31:28 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'system_pl_bram_rd_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of system_pl_bram_rd_0_1 (xilinx.com:user:pl_bram_rd:1.0) from (Rev. 12) to (Rev. 13)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Thu Mar 13 11:30:42 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'system_pl_bram_rd_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of system_pl_bram_rd_0_1 (xilinx.com:user:pl_bram_rd:1.0) from (Rev. 11) to (Rev. 12)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Wed Mar 12 11:16:37 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'ila_ttt'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of ila_ttt (xilinx.com:ip:ila:6.2) from (Rev. 8) to (Rev. 11)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Wed Mar 12 11:16:36 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'ila_rx_gtx_125M'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of ila_rx_gtx_125M (xilinx.com:ip:ila:6.2) from (Rev. 8) to (Rev. 11)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Wed Mar 12 11:16:35 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'ila_fifo_rx_100M'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of ila_fifo_rx_100M (xilinx.com:ip:ila:6.2) from (Rev. 8) to (Rev. 11)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Wed Mar 12 11:16:33 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'gtx_core0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of gtx_core0 (xilinx.com:ip:gtwizard:3.6) from (Rev. 10) to (Rev. 13)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Wed Mar 12 11:16:32 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fifo_generator_bitrate_gtx'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fifo_generator_bitrate_gtx (xilinx.com:ip:fifo_generator:13.2) from (Rev. 3) to (Rev. 5)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Wed Mar 12 11:16:32 2025
+| Host         : PC-20240920GGDE running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'fifo_generator_32_2_8bit'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of fifo_generator_32_2_8bit (xilinx.com:ip:fifo_generator:13.2) from (Rev. 3) to (Rev. 5)
+
+
+
+
+
+
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Sat Mar  8 20:32:58 2025
+| Host         : PC-20240909MONT running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z100ffg900-2
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'clk_cfg'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of clk_cfg (xilinx.com:ip:clk_wiz:6.0) from (Rev. 2) to (Rev. 6)
+

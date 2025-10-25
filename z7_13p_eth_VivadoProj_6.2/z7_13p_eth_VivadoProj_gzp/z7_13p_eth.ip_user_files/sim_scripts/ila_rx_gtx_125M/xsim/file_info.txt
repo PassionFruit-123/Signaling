@@ -1,0 +1,2 @@
+ila_rx_gtx_125M.v,verilog,xil_defaultlib,../../../../z7_13p_eth.srcs/sources_1/ip/gk/ila_rx_gtx_125M/sim/ila_rx_gtx_125M.v,incdir="../../../../z7_13p_eth.srcs/sources_1/ip/gk/ila_rx_gtx_125M/hdl/verilog"
+glbl.v,Verilog,xil_defaultlib,glbl.v

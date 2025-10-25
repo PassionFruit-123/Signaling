@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sat Mar 29 09:59:27 2025
+# Process ID: 37356
+# Current directory: D:/Documents/xc7z100/XC7Z100_XCVU13P/z7_13p_eth_new/z7_13p_eth/z7_13p_eth.runs/ila_lvds_net_in2_synth_1
+# Command line: vivado.exe -log ila_lvds_net_in2.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_lvds_net_in2.tcl
+# Log file: D:/Documents/xc7z100/XC7Z100_XCVU13P/z7_13p_eth_new/z7_13p_eth/z7_13p_eth.runs/ila_lvds_net_in2_synth_1/ila_lvds_net_in2.vds
+# Journal file: D:/Documents/xc7z100/XC7Z100_XCVU13P/z7_13p_eth_new/z7_13p_eth/z7_13p_eth.runs/ila_lvds_net_in2_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ila_lvds_net_in2.tcl -notrace

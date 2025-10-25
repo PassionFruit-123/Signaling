@@ -1,0 +1,1460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spirit:component xmlns:xilinx="http://www.xilinx.com" xmlns:spirit="http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <spirit:vendor>xilinx.com</spirit:vendor>
+  <spirit:library>user</spirit:library>
+  <spirit:name>pl_bram_rd</spirit:name>
+  <spirit:version>1.0</spirit:version>
+  <spirit:busInterfaces>
+    <spirit:busInterface>
+      <spirit:name>S00_AXI</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="aximm" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="aximm_rtl" spirit:version="1.0"/>
+      <spirit:slave>
+        <spirit:memoryMapRef spirit:memoryMapRef="S00_AXI"/>
+      </spirit:slave>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>AWADDR</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_awaddr</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>AWPROT</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_awprot</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>AWVALID</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_awvalid</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>AWREADY</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_awready</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>WDATA</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_wdata</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>WSTRB</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_wstrb</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>WVALID</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_wvalid</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>WREADY</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_wready</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>BRESP</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_bresp</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>BVALID</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_bvalid</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>BREADY</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_bready</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ARADDR</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_araddr</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ARPROT</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_arprot</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ARVALID</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_arvalid</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ARREADY</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_arready</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RDATA</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_rdata</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RRESP</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_rresp</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RVALID</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_rvalid</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RREADY</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_rready</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>WIZ_DATA_WIDTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:id="BUSIFPARAM_VALUE.S00_AXI.WIZ_DATA_WIDTH" spirit:choiceRef="choice_list_6fc15197">32</spirit:value>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>WIZ_NUM_REG</spirit:name>
+          <spirit:value spirit:format="long" spirit:id="BUSIFPARAM_VALUE.S00_AXI.WIZ_NUM_REG" spirit:minimum="4" spirit:maximum="512" spirit:rangeType="long">4</spirit:value>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>SUPPORTS_NARROW_BURST</spirit:name>
+          <spirit:value spirit:format="long" spirit:id="BUSIFPARAM_VALUE.S00_AXI.SUPPORTS_NARROW_BURST" spirit:choiceRef="choice_pairs_ce1226b1">0</spirit:value>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>S00_AXI_RST</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="reset" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="reset_rtl" spirit:version="1.0"/>
+      <spirit:slave/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RST</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_aresetn</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>POLARITY</spirit:name>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.S00_AXI_RST.POLARITY" spirit:choiceRef="choice_list_9d8b0d81">ACTIVE_LOW</spirit:value>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>S00_AXI_CLK</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="clock" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="clock_rtl" spirit:version="1.0"/>
+      <spirit:slave/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CLK</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axi_aclk</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>ASSOCIATED_BUSIF</spirit:name>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.S00_AXI_CLK.ASSOCIATED_BUSIF">S00_AXI</spirit:value>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>ASSOCIATED_RESET</spirit:name>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.S00_AXI_CLK.ASSOCIATED_RESET">s00_axi_aresetn</spirit:value>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>ram_rst</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="reset" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="reset_rtl" spirit:version="1.0"/>
+      <spirit:master/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RST</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_rst</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>ram_clk</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="clock" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="clock_rtl" spirit:version="1.0"/>
+      <spirit:master/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CLK</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_clk</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>ASSOCIATED_RESET</spirit:name>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.RAM_CLK.ASSOCIATED_RESET">ram_rst</spirit:value>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>BRAM_PORT</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="bram" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="bram_rtl" spirit:version="1.0"/>
+      <spirit:master/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RST</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_rst</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CLK</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_clk</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DIN</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_wr_data</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>EN</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_en</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>DOUT</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_rd_data</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>WE</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_we</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>ADDR</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>ram_addr</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>MASTER_TYPE</spirit:name>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.BRAM_PORT.MASTER_TYPE"/>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+  </spirit:busInterfaces>
+  <spirit:memoryMaps>
+    <spirit:memoryMap>
+      <spirit:name>S00_AXI</spirit:name>
+      <spirit:addressBlock>
+        <spirit:name>S00_AXI_reg</spirit:name>
+        <spirit:baseAddress spirit:format="long" spirit:resolve="user">0</spirit:baseAddress>
+        <spirit:range spirit:format="long">4096</spirit:range>
+        <spirit:width spirit:format="long">32</spirit:width>
+        <spirit:usage>register</spirit:usage>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>OFFSET_BASE_PARAM</spirit:name>
+            <spirit:value spirit:id="ADDRBLOCKPARAM_VALUE.S00_AXI.S00_AXI_REG.OFFSET_BASE_PARAM">C_S00_AXI_BASEADDR</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>OFFSET_HIGH_PARAM</spirit:name>
+            <spirit:value spirit:id="ADDRBLOCKPARAM_VALUE.S00_AXI.S00_AXI_REG.OFFSET_HIGH_PARAM">C_S00_AXI_HIGHADDR</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:addressBlock>
+    </spirit:memoryMap>
+  </spirit:memoryMaps>
+  <spirit:model>
+    <spirit:views>
+      <spirit:view>
+        <spirit:name>xilinx_verilogsynthesis</spirit:name>
+        <spirit:displayName>Verilog Synthesis</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:synthesis</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>pl_bram_rd_v1_0</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogsynthesis_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>viewChecksum</spirit:name>
+            <spirit:value>afc17b68</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_verilogbehavioralsimulation</spirit:name>
+        <spirit:displayName>Verilog Simulation</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:simulation</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>pl_bram_rd_v1_0</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogbehavioralsimulation_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>viewChecksum</spirit:name>
+            <spirit:value>afc17b68</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_xpgui</spirit:name>
+        <spirit:displayName>UI Layout</spirit:displayName>
+        <spirit:envIdentifier>:vivado.xilinx.com:xgui.ui</spirit:envIdentifier>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_xpgui_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>viewChecksum</spirit:name>
+            <spirit:value>0e5443b4</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>bd_tcl</spirit:name>
+        <spirit:displayName>Block Diagram</spirit:displayName>
+        <spirit:envIdentifier>:vivado.xilinx.com:block.diagram</spirit:envIdentifier>
+        <spirit:fileSetRef>
+          <spirit:localName>bd_tcl_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>viewChecksum</spirit:name>
+            <spirit:value>16328387</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+    </spirit:views>
+    <spirit:ports>
+      <spirit:port>
+        <spirit:name>start_wr</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>start_wr_addr</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic_vector</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>fifo_empty</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>fifo_rd_en</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>wr_data_en</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>wr_data</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic_vector</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>wr_rdy</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ram_rd_out</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>wr_end</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>DelayCntMax</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">15</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic_vector</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ram_clk</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ram_rd_data</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ram_en</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ram_addr</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ram_we</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">3</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ram_wr_data</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>ram_rst</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_aclk</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_aresetn</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_awaddr</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;MODELPARAM_VALUE.C_S00_AXI_ADDR_WIDTH&apos;)) - 1)">4</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_awprot</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">2</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_awvalid</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_awready</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_wdata</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;MODELPARAM_VALUE.C_S00_AXI_DATA_WIDTH&apos;)) - 1)">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_wstrb</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="((spirit:decode(id(&apos;MODELPARAM_VALUE.C_S00_AXI_DATA_WIDTH&apos;)) / 8) - 1)">3</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_wvalid</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_wready</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_bresp</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_bvalid</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_bready</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_araddr</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;MODELPARAM_VALUE.C_S00_AXI_ADDR_WIDTH&apos;)) - 1)">4</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_arprot</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">2</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_arvalid</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_arready</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_rdata</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;MODELPARAM_VALUE.C_S00_AXI_DATA_WIDTH&apos;)) - 1)">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_rresp</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long">1</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_rvalid</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axi_rready</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+    </spirit:ports>
+    <spirit:modelParameters>
+      <spirit:modelParameter xsi:type="spirit:nameValueTypeType" spirit:dataType="integer">
+        <spirit:name>C_S00_AXI_DATA_WIDTH</spirit:name>
+        <spirit:displayName>C S00 AXI DATA WIDTH</spirit:displayName>
+        <spirit:description>Width of S_AXI data bus</spirit:description>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_S00_AXI_DATA_WIDTH" spirit:order="3" spirit:rangeType="long">32</spirit:value>
+      </spirit:modelParameter>
+      <spirit:modelParameter spirit:dataType="integer">
+        <spirit:name>C_S00_AXI_ADDR_WIDTH</spirit:name>
+        <spirit:displayName>C S00 AXI ADDR WIDTH</spirit:displayName>
+        <spirit:description>Width of S_AXI address bus</spirit:description>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_S00_AXI_ADDR_WIDTH" spirit:order="4" spirit:rangeType="long">5</spirit:value>
+      </spirit:modelParameter>
+    </spirit:modelParameters>
+  </spirit:model>
+  <spirit:choices>
+    <spirit:choice>
+      <spirit:name>choice_list_6fc15197</spirit:name>
+      <spirit:enumeration>32</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_9d8b0d81</spirit:name>
+      <spirit:enumeration>ACTIVE_HIGH</spirit:enumeration>
+      <spirit:enumeration>ACTIVE_LOW</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_pairs_ce1226b1</spirit:name>
+      <spirit:enumeration spirit:text="true">1</spirit:enumeration>
+      <spirit:enumeration spirit:text="false">0</spirit:enumeration>
+    </spirit:choice>
+  </spirit:choices>
+  <spirit:fileSets>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogsynthesis_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>src/bram_rd.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/pl_bram_rd_v1_0_S00_AXI.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/pl_bram_rd_v1_0.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+        <spirit:userFileType>CHECKSUM_4f3abb56</spirit:userFileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogbehavioralsimulation_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>src/bram_rd.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/pl_bram_rd_v1_0_S00_AXI.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/pl_bram_rd_v1_0.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_xpgui_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>xgui/pl_bram_rd_v1_0.tcl</spirit:name>
+        <spirit:fileType>tclSource</spirit:fileType>
+        <spirit:userFileType>CHECKSUM_0e5443b4</spirit:userFileType>
+        <spirit:userFileType>XGUI_VERSION_2</spirit:userFileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>bd_tcl_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>bd/bd.tcl</spirit:name>
+        <spirit:fileType>tclSource</spirit:fileType>
+      </spirit:file>
+    </spirit:fileSet>
+  </spirit:fileSets>
+  <spirit:description>My new AXI IP</spirit:description>
+  <spirit:parameters>
+    <spirit:parameter>
+      <spirit:name>C_S00_AXI_DATA_WIDTH</spirit:name>
+      <spirit:displayName>C S00 AXI DATA WIDTH</spirit:displayName>
+      <spirit:description>Width of S_AXI data bus</spirit:description>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_S00_AXI_DATA_WIDTH" spirit:choiceRef="choice_list_6fc15197" spirit:order="3">32</spirit:value>
+      <spirit:vendorExtensions>
+        <xilinx:parameterInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:id="PARAM_ENABLEMENT.C_S00_AXI_DATA_WIDTH">false</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:parameterInfo>
+      </spirit:vendorExtensions>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>C_S00_AXI_ADDR_WIDTH</spirit:name>
+      <spirit:displayName>C S00 AXI ADDR WIDTH</spirit:displayName>
+      <spirit:description>Width of S_AXI address bus</spirit:description>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_S00_AXI_ADDR_WIDTH" spirit:order="4" spirit:rangeType="long">5</spirit:value>
+      <spirit:vendorExtensions>
+        <xilinx:parameterInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:id="PARAM_ENABLEMENT.C_S00_AXI_ADDR_WIDTH">false</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:parameterInfo>
+      </spirit:vendorExtensions>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>C_S00_AXI_BASEADDR</spirit:name>
+      <spirit:displayName>C S00 AXI BASEADDR</spirit:displayName>
+      <spirit:value spirit:format="bitString" spirit:resolve="user" spirit:id="PARAM_VALUE.C_S00_AXI_BASEADDR" spirit:order="5" spirit:bitStringLength="32">0xFFFFFFFF</spirit:value>
+      <spirit:vendorExtensions>
+        <xilinx:parameterInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:id="PARAM_ENABLEMENT.C_S00_AXI_BASEADDR">false</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:parameterInfo>
+      </spirit:vendorExtensions>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>C_S00_AXI_HIGHADDR</spirit:name>
+      <spirit:displayName>C S00 AXI HIGHADDR</spirit:displayName>
+      <spirit:value spirit:format="bitString" spirit:resolve="user" spirit:id="PARAM_VALUE.C_S00_AXI_HIGHADDR" spirit:order="6" spirit:bitStringLength="32">0x00000000</spirit:value>
+      <spirit:vendorExtensions>
+        <xilinx:parameterInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:id="PARAM_ENABLEMENT.C_S00_AXI_HIGHADDR">false</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:parameterInfo>
+      </spirit:vendorExtensions>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>Component_Name</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.Component_Name" spirit:order="1">pl_bram_rd_v1_0</spirit:value>
+    </spirit:parameter>
+  </spirit:parameters>
+  <spirit:vendorExtensions>
+    <xilinx:coreExtensions>
+      <xilinx:supportedFamilies>
+        <xilinx:family xilinx:lifeCycle="Pre-Production">zynq</xilinx:family>
+      </xilinx:supportedFamilies>
+      <xilinx:taxonomies>
+        <xilinx:taxonomy>AXI_Peripheral</xilinx:taxonomy>
+      </xilinx:taxonomies>
+      <xilinx:displayName>pl_bram_rd_v1.0</xilinx:displayName>
+      <xilinx:coreRevision>18</xilinx:coreRevision>
+      <xilinx:coreCreationDateTime>2025-09-11T03:05:28Z</xilinx:coreCreationDateTime>
+      <xilinx:tags>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@75bf3da1_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@12ddec3d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@731cbd49_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6a5ba1fe_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@23d2fec6_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4699935e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7888690b_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@ce90730_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@588c949c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@15211c91_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@22eb250c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1cb3691c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@354a8dd5_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@25a800c4_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@54e95041_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@279b6aa3_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7943d9f8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/test_z7_eth_psbram/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@639d4367_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@69fbde3f_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@493288ca_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@53bc52da_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3028a51f_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@289ab008_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@594baa6_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5ca64cd7_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4181f33d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@26115e6e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@47dea5ad_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@9afe655_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3dba3655_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@69971d09_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1b1640d2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2547cc3d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@378cd279_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@38fc7e2d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6be400a2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@19c99253_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@229f8ef4_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5c79f82f_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4d62304c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1e6e9a46_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4515613c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@c7bc8e2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@70ef186c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2769743a_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6f5096ed_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@c7a83b0_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@dada16_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7d1b7ec5_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7bf9a317_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@74a8d6ca_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5bdc946d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1317575c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4380b063_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@31c5381_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4d0c31f3_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@240207ba_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@411f2d7b_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@17560a7a_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@79d5844a_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2281aa10_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7ef88edb_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2321ccd8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6feb2521_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1da4aa50_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@29cd3ec4_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@26d2c16f_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5cc07c4b_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@73b30780_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5b3f8aa1_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4fa344d8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2fbcdfe4_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1a01cf60_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@36a82310_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6cfdcb32_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@692fc014_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@40e4f0f8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@428236f2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@27a68cb_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@20446671_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@379b88ec_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@205c50dd_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@48e0608d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1833df3d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6783f3af_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@63ffa834_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@63f95553_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@356dd9dd_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5c0d160c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@21cc8397_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@40137a39_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3e0811be_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@69ec3c92_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@10ee7277_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3f289db2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@9cb7618_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2a136d3_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@740e0713_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@40d12cc3_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4ec03437_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@79ef480d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3115eae9_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@772dd190_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@29d7b425_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@14010488_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5595daab_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@eb0b45e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@331756fd_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4ab5b84d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@73d9da10_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@a1ce090_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@34f14dc5_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@66b9905d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@101b565f_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5df8be1f_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1cd174d7_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3b924477_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@dd77f0d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1e57054d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@14a6e1cd_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@65689474_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7c151c30_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@214f35db_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@52cd0f8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@75e068ef_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6bd3b35e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4a5c48aa_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5d160d8a_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@577a7d8c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@44eff163_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@79ed8a5d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@30193129_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3ff980c2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@38d1bdd6_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5c6606c1_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6f19d7b3_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5d6ebf63_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7f2fac6e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7da32711_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1a07b0d1_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@22daf90e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@19431167_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7ca20800_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7432a0b5_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5399ecba_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@713e4e99_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@38cc9b97_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@530f96ae_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5a25f834_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6b255cf5_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@207bca13_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@45b9ab71_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@10b38d56_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@60c41336_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@50c1e6c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4fa046c7_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7818cd5d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@402d4399_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@794fd0b6_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@694bbf04_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@44263e80_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@9e363fa_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@28e851ca_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1310e97e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@56c38fd_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5783c24_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2f6ec2ab_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@79bcb630_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@60c2267d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@42d60bd6_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@134448e3_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@720a061b_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7edc3982_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@45d775b4_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@38aa9840_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@22201362_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@61f0951e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@337daac_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@502581d2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6466c2a8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@f4ec509_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@61521a48_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6ab5c2b_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2fdb09a8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@51026e39_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6140dabc_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@14b6d51e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@33213224_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@38d3dea8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@47089db8_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@53eed29d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@551458f9_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@36f5df90_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4303efd4_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@71ca532b_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72f587ee_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@11d70376_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@615cb189_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7d1b08f1_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6dbcddb2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@433d3027_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5b1947c0_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@cf1d958_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@310f23bf_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@144be776_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@51bff347_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@504c1eb3_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3b3ed6a6_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@106f2dab_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@75763d3d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5fb9d37b_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@50a07b9c_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@58896c35_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@775a9606_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1d2a8a3e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@f521f94_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@533e02c2_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@792d7a78_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@33df5289_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@735d00ee_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@40d18894_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7f2479d9_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@634d6331_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1b044865_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@35d9a245_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3720b950_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4f1ed856_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@387d608d_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5a3f58e3_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@249d6c82_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6835a2c5_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6a53286_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4e5e7429_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@711aa4b6_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3b02fc2e_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@45f8e988_ARCHIVE_LOCATION">e:/work/xd_Signal_processor_13p/PRJ/PL_PS_BRAM_ETHERNET/test_z7_eth_psbram_xd/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@78ae8eb2_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@53a3e4e_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@e626b8e_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4d2dbcba_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3957c1ce_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2bc9839e_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6cd3b251_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5b12e2c2_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@574525c9_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3edb0f99_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@78fd6696_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1ff6abda_ARCHIVE_LOCATION">c:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3ef54780_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@73c6f673_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@171b14f7_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@287aee2_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@57d39eb8_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@723509dc_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72f77a45_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3f14dc8e_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1df67850_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@34d0d76_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@262615ea_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1132332f_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@329f97f0_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7c626325_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@564e9f2_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@cc4ef43_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@480e38ea_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@21b274d1_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@32bff8cb_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@31b1b043_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6980ceb9_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5dcc380b_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1ff9f89e_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4daa3982_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@73408500_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3a77550b_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@f3182c1_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5ea6a8d6_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2ace839_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@66db69fd_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@41a120f1_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@433d26b5_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@20ab274e_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1e38ae6b_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@159b60ad_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@59ba6e7b_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@627a2ac0_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4e63d3c3_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5c71ea37_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3cc3523c_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4425fd6d_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@514fea63_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@27f9503_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@462ef2dc_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@707ac5d9_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3e25ae07_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@443d086c_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@237a7764_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7b0cfb3d_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4dd77ff6_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1ebdbbb2_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@70ff6cfb_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@de52691_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@494612ce_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@13c98d03_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@550ef3ce_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@55b06de1_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5fb0f0c2_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7e575422_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1ab1281a_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@80f260_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@453e0f4_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5e3a2b8b_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@65a35f69_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7c3acaa4_ARCHIVE_LOCATION">d:/2024Projects/signalling/z7_13p_eth_VivadoProj_6.2/z7_13p_eth_VivadoProj_gzp/ip_repo/pl_bram_rd_1.0</xilinx:tag>
+      </xilinx:tags>
+    </xilinx:coreExtensions>
+    <xilinx:packagingInfo>
+      <xilinx:xilinxVersion>2020.2</xilinx:xilinxVersion>
+      <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="27adf4b5"/>
+      <xilinx:checksum xilinx:scope="memoryMaps" xilinx:value="ed1368d5"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="52cfd93e"/>
+      <xilinx:checksum xilinx:scope="ports" xilinx:value="332d4dd2"/>
+      <xilinx:checksum xilinx:scope="hdlParameters" xilinx:value="2e811c89"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="b9a8e321"/>
+    </xilinx:packagingInfo>
+  </spirit:vendorExtensions>
+</spirit:component>

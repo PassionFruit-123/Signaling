@@ -1,0 +1,206 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Aug 11 16:35:06 2025
+# Process ID: 15992
+# Current directory: D:/z7_13p_eth_VivadoProj_gzp
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent6528 D:\z7_13p_eth_VivadoProj_gzp\z7_13p_eth.xpr
+# Log file: D:/z7_13p_eth_VivadoProj_gzp/vivado.log
+# Journal file: D:/z7_13p_eth_VivadoProj_gzp\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.xpr
+CRITICAL WARNING: [Project 1-19] Could not find the file 'D:/../test_z7_eth_psbram_xd13P/test_z7.srcs/sources_1/ip/aurora_64b66b_0.xcix'.
+CRITICAL WARNING: [Project 1-19] Could not find the file 'D:/../test_z7_eth_psbram_xd13P/test_z7.srcs/constrs_1/new/GTH.xdc'.
+ERROR: [Project 1-208] No val for DA Elab Attr
+WARNING: [filemgmt 20-922] The BXML file is of a newer version (0.39) then the current supported version (0.36).
+Data could be potentially be lost
+Scanning sources...
+Finished scanning sources
+CRITICAL WARNING: [Project 1-192] Failed to load run synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_0_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_generator_0_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_generator_32_2_8bit_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_generator_bitrate_gtx_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run gtx_core0_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_fifo_rx_100M_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_rx_gtx_125M_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_ttt_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_lvds_net_in2_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_generator_8_to_32bit_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_lvds_back_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_check_package_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run system_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_register_sfp_input_data_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_register_sfp_data_len_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_reshape_back_data_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run vio_sfp_port_sel_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_to_net_data_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run vio_back_space_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_LED_synth_1. Strategy Vivado Synthesis Defaults (Vivado Synthesis 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run impl_1. Strategy Performance_NetDelay_low (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_0_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_generator_0_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_generator_32_2_8bit_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_generator_bitrate_gtx_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run gtx_core0_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_fifo_rx_100M_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_rx_gtx_125M_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_ttt_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_lvds_net_in2_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_generator_8_to_32bit_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_lvds_back_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_check_package_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run system_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_register_sfp_input_data_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run fifo_register_sfp_data_len_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_reshape_back_data_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run vio_sfp_port_sel_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_to_net_data_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run vio_back_space_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-192] Failed to load run ila_LED_impl_1. Strategy Vivado Implementation Defaults (Vivado Implementation 2020) not recognized by Vivado. 
+
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorInstallDirModelSim has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorInstallDirQuesta has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorInstallDirIES has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorInstallDirXcelium has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorInstallDirVCS has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorInstallDirRiviera has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorInstallDirActiveHdl has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorGccInstallDirModelSim has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorGccInstallDirQuesta has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorGccInstallDirIES has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorGccInstallDirXcelium has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorGccInstallDirVCS has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorGccInstallDirRiviera has no valid value
+CRITICAL WARNING: [Project 1-532] XML ERROR: Project Option SimulatorGccInstallDirActiveHdl has no valid value
+WARNING: [filemgmt 56-3] Board Part Repository Path: Could not find the directory 'D:/../../../AppData/Roaming/Xilinx/Vivado/board_files'.
+CRITICAL WARNING: [Project 1-505] Unrecognized Option Name DcpsUptoDate
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/fifo_13p_data_cross_clk/fifo_13p_data_cross_clk.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/ila_sfp_frame_gen/ila_sfp_frame_gen.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/gk/vio_test/vio_test.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/ila_spf/ila_spf.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/fifo_generator_lvds_to_net/fifo_generator_lvds_to_net.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/fifo_generator_lvds_net/fifo_generator_lvds_net.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/clk_wiz_0/clk_wiz_0.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/clk_cfg/clk_cfg.xci
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/z7_13p_eth_VivadoProj_gzp/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/soft/Vivado/2018.3/data/ip'.
+WARNING: [IP_Flow 19-2162] IP 'ila_0' is locked:
+* Project containing IP 'ila_0' is read-only.
+* IP definition 'ILA (Integrated Logic Analyzer) (6.2)' for IP 'ila_0' (customized with software release 2020.1) has a different revision in the IP Catalog.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/gk/fifo_generator_32_2_8bit/fifo_generator_32_2_8bit.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/gk/fifo_generator_bitrate_gtx/fifo_generator_bitrate_gtx.xci
+WARNING: [IP_Flow 19-2162] IP 'gtx_core0' is locked:
+* Project containing IP 'gtx_core0' is read-only.
+* IP definition '7 Series FPGAs Transceivers Wizard (3.6)' for IP 'gtx_core0' (customized with software release 2020.2) has a different revision in the IP Catalog.
+Please select 'Report IP Status' from the 'Tools/Report' menu or run Tcl command 'report_ip_status' for more information.
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/gk/ila_fifo_rx_100M/ila_fifo_rx_100M.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/gk/ila_rx_gtx_125M/ila_rx_gtx_125M.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/gk/ila_ttt/ila_ttt.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/ila_lvds_net_in2/ila_lvds_net_in2.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/fifo_generator_8_to_32bit/fifo_generator_8_to_32bit.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/ila_lvds_back/ila_lvds_back.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/ila_check_package/ila_check_package.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/bd/system/ip/system_processing_system7_0_0/system_processing_system7_0_0.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/bd/system/ip/system_axi_bram_ctrl_0_0/system_axi_bram_ctrl_0_0.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/bd/system/ip/system_blk_mem_gen_0_0/system_blk_mem_gen_0_0.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/bd/system/ip/system_axi_smc_3/system_axi_smc_3.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/bd/system/ip/system_rst_ps7_0_50M_3/system_rst_ps7_0_50M_3.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/bd/system/ip/system_pl_bram_rd_0_1/system_pl_bram_rd_0_1.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/bd/system/ip/system_c_shift_ram_0_0/system_c_shift_ram_0_0.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/bd/system/ip/system_system_ila_0_0/system_system_ila_0_0.xci
+WARNING: [BD 41-1663] The design 'system.bd' cannot be modified due to following reason(s):
+* Project is read-only. Please run 'save_project_as' before making any change to the bd-design. 
+
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/fifo_register_sfp_input_data/fifo_register_sfp_input_data.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/fifo_register_sfp_data_len/fifo_register_sfp_data_len.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/ila_reshape_back_data/ila_reshape_back_data.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/vio_sfp_port_sel/vio_sfp_port_sel.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/ila_to_net_data/ila_to_net_data.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/vio_back_space/vio_back_space.xci
+WARNING: [IP_Flow 19-395] Problem validating against XML schema: see 'xilinx:componentInstanceExtensions' : Bad end of element
+CRITICAL WARNING: [IP_Flow 19-5097] Unable to determine VLNV from IP file; verify it has the correct syntax: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.srcs/sources_1/ip/ila_LED/ila_LED.xci
+WARNING: [Project 1-231] Project 'z7_13p_eth.xpr' was created with a future version and may or may not perform reliably with this version of Vivado. It has been opened in read-only mode for the protection of unrecognized data. Use 'File | Save Project As...' if you wish to alter a copy of the project.
+open_project: Time (s): cpu = 00:00:04 ; elapsed = 00:00:07 . Memory (MB): peak = 851.816 ; gain = 226.582
+ERROR: [Common 17-39] 'open_project' failed due to earlier errors.
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Aug 11 16:38:33 2025...

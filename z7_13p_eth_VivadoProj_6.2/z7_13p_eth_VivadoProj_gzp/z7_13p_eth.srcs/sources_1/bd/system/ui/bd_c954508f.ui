@@ -1,0 +1,83 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_Layers":"/c_shift_ram_0_Q:true|/pl_bram_rd_0_ram_clk:true|/processing_system7_0_FCLK_CLK0:true|/processing_system7_0_FCLK_RESET0_N:true|/pl_bram_rd_0_ram_rst:true|/rst_ps7_0_50M_peripheral_aresetn:true|",
+   "Default View_ScaleFactor":"0.878578",
+   "Default View_TopLeft":"546,452",
+   "Display-PortTypeClock":"true",
+   "Display-PortTypeData":"true",
+   "Display-PortTypeOthers":"true",
+   "Display-PortTypeReset":"true",
+   "DisplayPinAutomationMissing":"1",
+   "DisplayPinsOfHiddenNets":"1",
+   "DisplayTieOff":"1",
+   "ExpandedHierarchyInLayout":"",
+   "Interfaces View_Layers":"/c_shift_ram_0_Q:false|/pl_bram_rd_0_ram_clk:false|/processing_system7_0_FCLK_CLK0:false|/processing_system7_0_FCLK_RESET0_N:false|/pl_bram_rd_0_ram_rst:false|/rst_ps7_0_50M_peripheral_aresetn:false|",
+   "Interfaces View_ScaleFactor":"0.653024",
+   "Interfaces View_TopLeft":"-172,-75",
+   "commentid":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 5 -x 1800 -y 20 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 5 -x 1800 -y 300 -defaultsOSRD
+preplace port GPIO -pg 1 -lvl 5 -x 1800 -y 780 -defaultsOSRD
+preplace port FCLK_RESET0_N -pg 1 -lvl 5 -x 1800 -y 320 -defaultsOSRD
+preplace port FCLK_CLK -pg 1 -lvl 5 -x 1800 -y 520 -defaultsOSRD
+preplace port start_wr -pg 1 -lvl 0 -x -190 -y 440 -defaultsOSRD
+preplace port wr_data_en -pg 1 -lvl 0 -x -190 -y 500 -defaultsOSRD
+preplace port wr_rdy -pg 1 -lvl 5 -x 1800 -y 460 -defaultsOSRD
+preplace port fifo_rd_en -pg 1 -lvl 5 -x 1800 -y 420 -defaultsOSRD
+preplace port fifo_empty -pg 1 -lvl 0 -x -190 -y 480 -defaultsOSRD
+preplace port ram_rd_out -pg 1 -lvl 5 -x 1800 -y 440 -defaultsOSRD
+preplace port wr_end -pg 1 -lvl 5 -x 1800 -y 480 -defaultsOSRD
+preplace portBus dout -pg 1 -lvl 5 -x 1800 -y 500 -defaultsOSRD
+preplace portBus ram_en -pg 1 -lvl 5 -x 1800 -y 380 -defaultsOSRD
+preplace portBus wr_data -pg 1 -lvl 0 -x -190 -y 520 -defaultsOSRD
+preplace portBus start_wr_addr -pg 1 -lvl 0 -x -190 -y 460 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 70 -y 150 -defaultsOSRD
+preplace inst blk_mem_gen_0 -pg 1 -lvl 4 -x 1563 -y 440 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 1 -x 70 -y 360 -defaultsOSRD
+preplace inst c_shift_ram_0 -pg 1 -lvl 4 -x 1563 -y 940 -defaultsOSRD
+preplace inst axi_bram_ctrl_0 -pg 1 -lvl 3 -x 1100 -y 280 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 2 -x 490 -y 220 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 4 -x 1563 -y 1460 -defaultsOSRD
+preplace inst vio_0 -pg 1 -lvl 3 -x 1100 -y 960 -defaultsOSRD
+preplace inst pl_bram_rd_0 -pg 1 -lvl 3 -x 1100 -y 720 -defaultsOSRD
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 2 290 310 670
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 5 -170 40 280 130 NJ 130 NJ 130 1720J
+preplace netloc blk_mem_gen_0_doutb 1 3 2 1370 580 1720J
+preplace netloc pl_bram_rd_0_ram_wr_data 1 3 1 1340 440n
+preplace netloc pl_bram_rd_0_ram_we 1 3 1 1380 520n
+preplace netloc pl_bram_rd_0_ram_addr 1 3 1 1300 400n
+preplace netloc pl_bram_rd_0_ram_clk 1 3 1 1280 420n
+preplace netloc pl_bram_rd_0_ram_en 1 3 1 1390 480n
+preplace netloc c_shift_ram_0_Q 1 4 1 1740J 380n
+preplace netloc start_wr_0_1 1 0 3 -150J 660 NJ 660 NJ
+preplace netloc wr_data_en_0_1 1 0 3 -160J 720 NJ 720 NJ
+preplace netloc wr_data_0_1 1 0 3 -170J 740 NJ 740 NJ
+preplace netloc pl_bram_rd_0_wr_rdy 1 3 2 1320J 760 1760J
+preplace netloc pl_bram_rd_0_fifo_rd_en 1 3 2 NJ 770 1750J
+preplace netloc fifo_empty_0_1 1 0 3 NJ 480 NJ 480 630J
+preplace netloc start_wr_addr_0_1 1 0 3 NJ 460 NJ 460 640J
+preplace netloc pl_bram_rd_0_ram_rd_out 1 3 2 1310J 740 1710J
+preplace netloc pl_bram_rd_0_wr_end 1 3 2 1360J 750 1770J
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 5 -150 260 270 300 650 540 1270 590 1780J
+preplace netloc pl_bram_rd_0_ram_rst 1 3 1 1350 500n
+preplace netloc vio_0_probe_out0 1 2 2 680 550 1260
+preplace netloc processing_system7_0_DDR 1 1 4 290J 20 NJ 20 NJ 20 NJ
+preplace netloc axi_smc_M00_AXI 1 2 1 680 210n
+preplace netloc axi_bram_ctrl_0_BRAM_PORTA 1 3 1 1290 280n
+preplace netloc processing_system7_0_GPIO_0 1 1 4 NJ 100 NJ 100 NJ 100 1730J
+preplace netloc pl_bram_rd_0_BRAM_PORT 1 3 1 1330 380n
+preplace netloc axi_smc_M01_AXI 1 2 1 660 230n
+preplace netloc processing_system7_0_FIXED_IO 1 1 4 NJ 140 NJ 140 NJ 140 1710J
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 290 160n
+levelinfo -pg 1 -190 70 490 1100 1563 1800
+pagesize -pg 1 -db -bbox -sgen -370 -120 1970 1680
+"
+}
+{
+   "da_axi4_cnt":"8",
+   "da_bram_cntlr_cnt":"4",
+   "da_clkrst_cnt":"2",
+   "da_ps7_cnt":"3"
+}

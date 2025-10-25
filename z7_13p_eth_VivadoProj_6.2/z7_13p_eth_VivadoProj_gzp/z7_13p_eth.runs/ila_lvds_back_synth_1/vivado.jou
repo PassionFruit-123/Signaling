@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Wed Mar 12 19:49:55 2025
+# Process ID: 131412
+# Current directory: C:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/z7_13p_eth.runs/ila_lvds_back_synth_1
+# Command line: vivado.exe -log ila_lvds_back.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_lvds_back.tcl
+# Log file: C:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/z7_13p_eth.runs/ila_lvds_back_synth_1/ila_lvds_back.vds
+# Journal file: C:/Users/Administrator/Desktop/signalling/z7_13p_eth/z7_13p_eth/z7_13p_eth.runs/ila_lvds_back_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ila_lvds_back.tcl -notrace

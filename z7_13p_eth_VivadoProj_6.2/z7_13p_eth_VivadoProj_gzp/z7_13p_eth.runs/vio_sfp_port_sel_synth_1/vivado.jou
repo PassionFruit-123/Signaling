@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Jul 29 11:27:54 2025
+# Process ID: 334796
+# Current directory: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/vio_sfp_port_sel_synth_1
+# Command line: vivado.exe -log vio_sfp_port_sel.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source vio_sfp_port_sel.tcl
+# Log file: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/vio_sfp_port_sel_synth_1/vio_sfp_port_sel.vds
+# Journal file: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/vio_sfp_port_sel_synth_1\vivado.jou
+#-----------------------------------------------------------
+source vio_sfp_port_sel.tcl -notrace

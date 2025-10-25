@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Tue Apr 22 11:50:51 2025
+# Process ID: 101416
+# Current directory: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/fifo_register_sfp_input_data_synth_1
+# Command line: vivado.exe -log fifo_register_sfp_input_data.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fifo_register_sfp_input_data.tcl
+# Log file: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/fifo_register_sfp_input_data_synth_1/fifo_register_sfp_input_data.vds
+# Journal file: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/fifo_register_sfp_input_data_synth_1\vivado.jou
+#-----------------------------------------------------------
+source fifo_register_sfp_input_data.tcl -notrace

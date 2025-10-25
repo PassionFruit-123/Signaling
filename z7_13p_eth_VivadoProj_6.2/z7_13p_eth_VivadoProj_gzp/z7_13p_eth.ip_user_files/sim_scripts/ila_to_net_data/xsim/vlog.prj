@@ -1,0 +1,6 @@
+verilog xil_defaultlib --include "E:/Vivado/Vivado/2020.2/data/xilinx_vip/include" --include "../../../../z7_13p_eth.srcs/sources_1/ip/ila_to_net_data/hdl/verilog" \
+"../../../../z7_13p_eth.srcs/sources_1/ip/ila_to_net_data/sim/ila_to_net_data.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

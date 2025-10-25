@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Aug  4 17:55:11 2025
+# Process ID: 8316
+# Current directory: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/ila_LED_synth_1
+# Command line: vivado.exe -log ila_LED.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ila_LED.tcl
+# Log file: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/ila_LED_synth_1/ila_LED.vds
+# Journal file: D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/ila_LED_synth_1\vivado.jou
+#-----------------------------------------------------------
+source ila_LED.tcl -notrace

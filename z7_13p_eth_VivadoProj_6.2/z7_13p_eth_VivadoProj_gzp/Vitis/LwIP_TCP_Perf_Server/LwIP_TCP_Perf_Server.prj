@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="LwIP_TCP_Perf_Server" location="D:/Documents/xc7z100/XC7Z100_XCVU13P/z7_13p_eth_new/z7_13p_eth/Vitis/LwIP_TCP_Perf_Server" platform="D:/Documents/xc7z100/XC7Z100_XCVU13P/z7_13p_eth_new/z7_13p_eth/Vitis/top/export/top/top.xpfm" platformUID="xilinx:::0.0(custom)" systemProject="LwIP_TCP_Perf_Server_system" sysConfig="top" runtime="cpp" cpu="LwIP_standalone_ps7_cortexa9_0" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="da8fb21337b4f23af068e7ff08a8d3e7">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.1352545217">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1592010726" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="lwip_tcp_perf_server" hasBspSettings="true"/>
+</sdkproject:SdkProject>

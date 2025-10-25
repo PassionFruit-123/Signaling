@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="fifo_register_sfp_data_len_synth_1" LaunchPart="xc7z100ffg900-2" LaunchTime="1745293929">
+  <File Type="PA-TCL" Name="fifo_register_sfp_data_len.tcl"/>
+  <File Type="REPORTS-TCL" Name="fifo_register_sfp_data_len_reports.tcl"/>
+  <File Type="RDS-RDS" Name="fifo_register_sfp_data_len.vds"/>
+  <File Type="RDS-UTIL" Name="fifo_register_sfp_data_len_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="fifo_register_sfp_data_len_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="fifo_register_sfp_data_len.dcp"/>
+  <FileSet Name="sources" Type="BlockSrcs" RelSrcDir="$PSRCDIR/fifo_register_sfp_data_len">
+    <File Path="$PSRCDIR/sources_1/ip/fifo_register_sfp_data_len/fifo_register_sfp_data_len.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="fifo_register_sfp_data_len"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="BlockSrcs" RelSrcDir="$PSRCDIR/fifo_register_sfp_data_len">
+    <File Path="$PSRCDIR/sources_1/ip/fifo_register_sfp_data_len/fifo_register_sfp_data_len.xci">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="TopModule" Val="fifo_register_sfp_data_len"/>
+      <Option Name="UseBlackboxStub" Val="1"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>

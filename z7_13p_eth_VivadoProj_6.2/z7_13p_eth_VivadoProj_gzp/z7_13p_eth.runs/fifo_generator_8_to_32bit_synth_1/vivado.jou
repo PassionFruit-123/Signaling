@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Mon Jul  7 21:21:06 2025
+# Process ID: 31912
+# Current directory: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/fifo_generator_8_to_32bit_synth_1
+# Command line: vivado.exe -log fifo_generator_8_to_32bit.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fifo_generator_8_to_32bit.tcl
+# Log file: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/fifo_generator_8_to_32bit_synth_1/fifo_generator_8_to_32bit.vds
+# Journal file: D:/2024Projects/signalling/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.runs/fifo_generator_8_to_32bit_synth_1\vivado.jou
+#-----------------------------------------------------------
+source fifo_generator_8_to_32bit.tcl -notrace

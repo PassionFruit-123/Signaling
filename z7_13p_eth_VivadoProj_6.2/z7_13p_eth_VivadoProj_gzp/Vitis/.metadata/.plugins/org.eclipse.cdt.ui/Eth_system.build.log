@@ -1,0 +1,10 @@
+22:48:43 **** Build of configuration Debug for project Eth_system ****
+make all 
+Generating bif file for the system project
+generate_system_bif.bat 52742 D:/z7_13p_eth_VivadoProj_gzp/Vitis/top/export/top/top.xpfm standalone_domain D:/z7_13p_eth_VivadoProj_gzp/Vitis/Eth_system/Debug/system.bif
+sdcard_gen --xpfm D:/z7_13p_eth_VivadoProj_gzp/Vitis/top/export/top/top.xpfm --sys_config top --bif D:/z7_13p_eth_VivadoProj_gzp/Vitis/Eth_system/Debug/system.bif --bitstream D:/z7_13p_eth_VivadoProj_gzp/Vitis/Eth/_ide/bitstream/top.bit --elf D:/z7_13p_eth_VivadoProj_gzp/Vitis/Eth/Debug/Eth.elf,ps7_cortexa9_0
+creating BOOT.BIN using D:/z7_13p_eth_VivadoProj_gzp/Vitis/Eth/_ide/bitstream/top.bit
+Running D:/xilinx2020/Vitis/2020.2/bin/bootgen  -image D:/z7_13p_eth_VivadoProj_gzp/Vitis/Eth_system/Debug/sd_card_temp/boot.bif -w -o i BOOT.BIN
+
+22:48:54 Build Finished (took 10s.304ms)
+

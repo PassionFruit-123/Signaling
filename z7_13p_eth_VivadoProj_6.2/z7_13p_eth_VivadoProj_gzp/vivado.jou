@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Aug 11 16:35:06 2025
+# Process ID: 15992
+# Current directory: D:/z7_13p_eth_VivadoProj_gzp
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent6528 D:\z7_13p_eth_VivadoProj_gzp\z7_13p_eth.xpr
+# Log file: D:/z7_13p_eth_VivadoProj_gzp/vivado.log
+# Journal file: D:/z7_13p_eth_VivadoProj_gzp\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/z7_13p_eth_VivadoProj_gzp/z7_13p_eth.xpr
+update_compile_order -fileset sources_1

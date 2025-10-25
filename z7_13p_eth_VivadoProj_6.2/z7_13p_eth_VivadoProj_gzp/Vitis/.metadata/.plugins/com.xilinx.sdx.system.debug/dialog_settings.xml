@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<item key="Eth_system-imgFile" value="D:/Documents/xc7z100/XC7Z100_XCVU13P/z7_13p_eth_new/z7_13p_eth/Vitis/Eth_system/_ide/bootimage/BOOT.bin"/>
+	<item key="Eth_system-offSet" value=""/>
+	<item key="Eth_system-initFile" value="D:/Documents/xc7z100/XC7Z100_XCVU13P/z7_13p_eth_new/z7_13p_eth/Vitis/top/export/top/sw/top/boot/fsbl.elf"/>
+	<item key="Eth_system-flashType" value="qspi-x4-single"/>
+	<item key="Eth_system-verifyFlash" value="false"/>
+	<item key="Eth_system-blankCheck" value="false"/>
+	<item key="Eth_system-device" value="Auto Detect"/>
+	<item key="Eth_system-target" value="Local"/>
+	<item key="programflash.hwplatform" value="Eth_system"/>
+</section>

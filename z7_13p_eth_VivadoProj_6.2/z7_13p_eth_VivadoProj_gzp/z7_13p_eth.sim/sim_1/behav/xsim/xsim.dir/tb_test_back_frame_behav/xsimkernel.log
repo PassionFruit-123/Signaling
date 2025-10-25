@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_test_back_frame_behav/xsimk.exe -simmode gui -wdb tb_test_back_frame_behav.wdb -simrunnum 0 -socket 53709
+Design successfully loaded
+Design Loading Memory Usage: 9632 KB (Peak: 9632 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 10748 KB (Peak: 10748 KB)
+Simulation CPU Usage: 0 ms
